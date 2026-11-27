@@ -1,0 +1,13 @@
+{
+  "name": "metroblue-staff-directory",
+  "version": "1.0.0",
+  "description": "MetroBlue internal staff directory search (fictional sample data)",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test"
+  }
+}

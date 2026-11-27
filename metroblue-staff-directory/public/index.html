@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff directory - MetroBlue</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap">MetroBlue</div></header>
+  <main id="main" class="wrap">
+    <section id="search-view">
+      <h1>Staff directory</h1>
+      <form id="search-form" role="search" novalidate>
+        <label for="q">Search staff</label>
+        <div class="search-row">
+          <input id="q" name="q" type="search" maxlength="50" autocomplete="off" spellcheck="false" aria-describedby="hint message">
+          <button type="submit">Search</button>
+        </div>
+        <p id="hint" class="hint"></p>
+        <p id="message" class="error" aria-live="polite"></p>
+      </form>
+      <div id="status" aria-live="polite">
+        <div id="panel" class="panel" hidden><h2 id="panel-heading"></h2><p id="panel-message"></p></div>
+        <p id="count" class="count" hidden></p>
+        <p id="notice" class="notice" hidden></p>
+      </div>
+      <ul id="list" class="results"></ul>
+    </section>
+
+    <section id="profile-view" hidden>
+      <p><a id="back" href="#/">Back to search</a></p>
+      <div id="profile-panel" class="panel" aria-live="polite" hidden><h1 id="profile-panel-heading" tabindex="-1"></h1><p id="profile-panel-message"></p></div>
+      <article id="profile" hidden><h1 id="profile-name" tabindex="-1"></h1><dl id="profile-fields"></dl></article>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
